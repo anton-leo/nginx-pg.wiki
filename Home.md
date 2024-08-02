@@ -46,9 +46,7 @@ X-Forwarded-For
 
  
 
-### 3. Add HTTP security headers at NGINX only if header value is not set in response from the upstream. Default is set to
-
-none and only set in case nothing is returned from the upstream.
+### 3. Add HTTP security headers at NGINX only if header value is not set in response from the upstream. Default is set to none and only set in case nothing is returned from the upstream.
 
 HTTP Headers Value
 
